@@ -1,3 +1,11 @@
 *.log
 .qwen/tmp/
 __pycache__/
+
+# common baseline (vibe-station src/common/gitignore)
+**/build
+**/archives
+**/.venv
+**/__pycache__
+**/.DS_Store
+**/._*
