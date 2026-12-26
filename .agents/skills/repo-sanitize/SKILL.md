@@ -12,8 +12,10 @@ current working directory. Work in the repository being sanitized.
 ```bash
 python3 <skill-dir>/scripts/scan.py [--history] [--pii] [--repo DIR]
 python3 <skill-dir>/scripts/scan.py --history --emit-replace <file-outside-repo>
-bash    <skill-dir>/scripts/purge.sh [--replace-file F] [--path P]... [--apply]
+<skill-dir>/scripts/purge.sh [--replace-file F] [--path P]... [--apply]
 ```
+
+On Windows, run shell scripts in Git Bash (avoid WSL's `bash.exe`).
 
 ## Golden rules
 
